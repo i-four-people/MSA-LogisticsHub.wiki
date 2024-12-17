@@ -89,7 +89,7 @@ public void assignManagersForPendingRoutes() {
 }
 ```
 
-1. **라운드 로빈 방식으로 담당자 배정**
+2. **라운드 로빈 방식으로 담당자 배정**
 
 ```java
 private void assignManagerToGroupedRoutes(RouteKey routeKey, List<DeliveryRoute> routes) {
@@ -114,7 +114,7 @@ private void assignManagerToGroupedRoutes(RouteKey routeKey, List<DeliveryRoute>
 }
 ```
 
-1. **스케줄링을 통한 담당자 배정 로직**
+3. **스케줄링을 통한 담당자 배정 로직**
 
 ```java
 @Scheduled(fixedRateString = "${scheduler.delivery-assignment.interval}")
